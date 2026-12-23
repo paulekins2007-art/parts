@@ -1,0 +1,9 @@
+{
+  "name": "Colindale Parts",
+  "short_name": "Colindale Parts",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f5f8",
+  "theme_color": "#0b4e9b",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
