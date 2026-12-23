@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colindale Parts</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Colindale Parts">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+body{margin:0;padding:48px 24px;text-align:center;font:20px/1.5 system-ui,sans-serif;background:#f2f5f8;color:#13202e}
+a{display:inline-block;margin-top:16px;padding:18px 32px;border-radius:12px;background:#0b4e9b;color:#fff;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<h1>Colindale Autobody Ltd</h1>
+<p>To install: add this page to your home screen.</p>
+<a id="open">Open parts page</a>
+<script>
+// Paste your web app link (ending in /exec) between the quotes.
+var APP = 'PASTE_YOUR_LINK_HERE';
+document.getElementById('open').href = APP;
+// Opened from the home screen icon: go straight to the app.
+if (navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace(APP);
+</script>
+</body>
+</html>
